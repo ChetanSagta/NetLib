@@ -1,0 +1,21 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-Wall",
+      "-Werror",
+      "-pedantic",
+      "-Wshadow",
+      "-std=c++11",
+      "-g",
+      "-I/usr/include/x86_64-linux-gnu/",
+      "-c",
+      "-o",
+      "build/net.o",
+      "src/net.cpp"
+    ],
+    "directory": "/home/chetan/Code/net",
+    "file": "/home/chetan/Code/net/src/net.cpp",
+    "output": "/home/chetan/Code/net/build/net.o"
+  }
+]
